@@ -10,7 +10,12 @@ DSH（DeepSeek Harness）网络模式切换插件：在 **设置页** 一键切�
 ## 安装
 
 ```powershell
+# npm 源（推荐）
 dsh plugin --profile web add dsh-network-mode
+
+# GitHub 源
+dsh plugin --profile web add github:SeekTureWorld/dsh-network-mode
+
 # 或本地目录（开发时）：
 dsh plugin --profile web add D:\path\to\dsh-network-mode
 ```
