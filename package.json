@@ -1,0 +1,62 @@
+{
+  "name": "dsh-network-mode",
+  "version": "2.0.0",
+  "description": "Switch DSH between localhost (127.0.0.1) and LAN (0.0.0.0) bind from the Settings page (LAN access off by default), with a crypto.randomUUID polyfill for non-secure LAN origins.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": "./client/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "client",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "plugin",
+    "network",
+    "lan-access"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "SeekTureWorld",
+    "email": "cn_zm@outlook.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeekTureWorld/dsh-network-mode.git"
+  },
+  "homepage": "https://github.com/SeekTureWorld/dsh-network-mode",
+  "bugs": {
+    "url": "https://github.com/SeekTureWorld/dsh-network-mode/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-host-webserver": "*"
+  }
+}

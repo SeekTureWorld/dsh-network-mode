@@ -1,0 +1,8 @@
+# dsh-network-mode: host service mount.
+# The browser half is discovered through package.json's dsh.client declaration
+# (no separate Loader row needed). The webserver host override lives in the
+# profile's user patch layer (~/.dsh/profiles/web/cordis.patch.yml) and is
+# managed by the host plugin itself.
+- insert:
+    - id: dsh-network-mode
+      name: 'dsh-network-mode'
